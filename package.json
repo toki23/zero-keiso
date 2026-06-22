@@ -1,0 +1,20 @@
+{
+  "name": "otel-winston-zero-code-sample",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenTelemetry zero-code instrumentation with Winston trace correlation",
+  "main": "app.js",
+  "scripts": {
+    "start": "node --require @opentelemetry/auto-instrumentations-node/register app.js",
+    "start:plain": "node app.js",
+    "verify": "node verify.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@opentelemetry/api": "latest",
+    "@opentelemetry/auto-instrumentations-node": "latest",
+    "winston": "latest"
+  }
+}
